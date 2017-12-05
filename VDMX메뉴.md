@@ -6,31 +6,33 @@ Workspace 에서 설정
 
 **[[Workspace Inspector]]**
 
-각 탭을 누르면 각각의 inspector가 생김
+> 각 탭을 누르면 각각의 [inspector](inspector) 가 생김
+
+
 
 -----------
-Files 
+**Files** 
 > 파일들 관리
 
-Vid In
+**Vid In**
 > 비디오Input설정할 수 있음
 
-Assets
+**Assets**
 > 내가 원하는 내용을 에셋으로 만들어 놓을 수 있음
 > FX 즐겨찾기등을 할 수 있음
 > 마우스 오른 클릭  > Create New Category(12/4)
 > 로 Favorite 만든 후에 원하는 Fx넣기
 
-Presets
+**Presets**
 > 
 
 
-Layers
+**Layers**
 > 화면 레이어 설정
 > 포토샵의 레이어와 같은 개념으로 영상도 여러 개의 레이어가 겹쳐져서 하나의 영상을 만듬
 
 
-Plugins
+**Plugins**
 
 
 * 공통::연결하기>>마우스오른쪽클릭
@@ -51,7 +53,7 @@ Plugins
  
 
 
-* Audio Analysis (12/4)
+* #### Audio Analysis (12/4)
 
 		* 오디오 입력에 반응을 할 수 있게 해 줌
 		* 어떤 음역대에서 반응을 할 지 설정 할 수 있음
